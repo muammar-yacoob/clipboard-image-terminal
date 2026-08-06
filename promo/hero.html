@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: transparent;
+    display: flex; align-items: center; justify-content: center;
+    height: 100vh;
+  }
+  .window {
+    border-radius: 12px;
+    overflow: hidden;
+    background: #0b1020;
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 30px 60px -20px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.02) inset;
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    width: 640px;
+  }
+  .titlebar {
+    display: flex; align-items: center; gap: 8px;
+    padding: 10px 14px;
+    background: rgba(255,255,255,0.03);
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  .red { background: #ff5f56; }
+  .amber { background: #ffbd2e; }
+  .greenDot { background: #27c93f; }
+  .title { margin-left: 10px; font-size: 12px; color: rgba(255,255,255,0.4); letter-spacing: 0.02em; }
+  .body { padding: 20px 22px 26px; font-size: 14px; line-height: 1.75; color: #cbd5e1; }
+  .line { white-space: pre-wrap; word-break: break-word; }
+  .prompt { color: #34d399; }
+  .white { color: #f8fafc; }
+  .green { color: #34d399; }
+  .cyan { color: #22d3ee; }
+  .yellow { color: #fbbf24; }
+  .dim { color: #64748b; }
+  .bold { font-weight: 600; }
+  .cursor {
+    display: inline-block; width: 8px; height: 16px;
+    margin-left: 2px; transform: translateY(3px);
+    background: #34d399; animation: blink 1s step-end infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+</head>
+<body>
+  <div class="window">
+    <div class="titlebar">
+      <span class="dot red"></span>
+      <span class="dot amber"></span>
+      <span class="dot greenDot"></span>
+      <span class="title">clipimg</span>
+    </div>
+    <div class="body">
+      <div class="line"><span class="prompt">$ </span><span class="white">clipimg</span></div>
+      <div class="line"><span class="green bold">&#9670; Img #1</span> <span class="dim">&middot;</span> <span class="cyan">~1590 tok</span> <span class="dim">&middot;</span> <span class="white">1478&times;831</span> <span class="dim">&middot;</span> <span class="white">83.2 KB</span>   <span class="green">&darr; saved ~3194 (67%)</span></div>
+      <div class="line dim">/tmp/clipboard-images/aa3d09adb1db9c61.png</div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="prompt">$ </span><span class="white">claude "look at $(clipimg)"</span><span class="cursor"></span></div>
+    </div>
+  </div>
+</body>
+</html>
