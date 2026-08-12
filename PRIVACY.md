@@ -9,3 +9,5 @@
   older than 7 days are pruned automatically. Nothing leaves your device.
 
 That's it. Your clipboard, your machine, your files.
+
+_Published by [Spark Games Ltd](https://spark-apps.co) · company no. 15379140_
