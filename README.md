@@ -26,6 +26,10 @@
   [![GitHub Stars](https://img.shields.io/github/stars/muammar-yacoob/clipboard-image-terminal?style=social)][stars-link]
 </div>
 
+<div align="center">
+  <img src="promo/demo.gif" width="700" alt="Copying an image, then handing its path to an AI tool">
+</div>
+
 ---
 
 AI coding tools (Claude Code, Aider, etc.) can't see an image you copy until it's a file on disk — and on **WSL** the Linux side can't even read the Windows clipboard. Copy any image; this saves it as a PNG (auto-downscaled to save vision tokens) and hands the AI tool its path. Works on **WSL/Windows, macOS, and Linux**.
