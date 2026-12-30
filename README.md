@@ -1,6 +1,6 @@
 [//]: # (Constants)
 [coffee-link]: https://buymeacoffee.com/spark88
-[website-link]: https://spark-games.co.uk
+[website-link]: https://spark-apps.co
 [repo-link]: https://github.com/muammar-yacoob/clipboard-image-terminal
 [issues-link]: https://github.com/muammar-yacoob/clipboard-image-terminal/issues
 [release-link]: https://github.com/muammar-yacoob/clipboard-image-terminal/releases
