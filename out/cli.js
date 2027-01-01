@@ -149,7 +149,7 @@ function showStatus(opts) {
     console.log(`  ${logger_1.fmt.bold(String(store.count))} ${noun} ${logger_1.fmt.dim('·')} ${(0, format_1.humanSize)(store.totalBytes)} on disk${counter}`);
     if (store.count === 0) {
         console.log();
-        console.log(logger_1.fmt.dim('  no saved images yet — copy an image (the watcher auto-saves) or run `clipimg paste`'));
+        console.log(logger_1.fmt.dim('  no saved images yet. Copy an image, then run `clipimg`'));
         return;
     }
     console.log();

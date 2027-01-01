@@ -161,7 +161,7 @@ function showStatus(opts: { dir: string }): void {
 
   if (store.count === 0) {
     console.log();
-    console.log(fmt.dim('  no saved images yet — copy an image (the watcher auto-saves) or run `clipimg paste`'));
+    console.log(fmt.dim('  no saved images yet. Copy an image, then run `clipimg`'));
     return;
   }
 
