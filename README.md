@@ -36,9 +36,13 @@ AI coding tools (Claude Code, Aider, etc.) can't see an image you copy until it'
 **CLI**, for any terminal or AI tool:
 
 ```sh
-npm install -g clipboard-image-terminal
+npm install -g github:muammar-yacoob/clipboard-image-terminal
 claude "look at $(clipimg)"   # copy an image first, then run this
 ```
+
+> The npm release (`npm install -g clipboard-image-terminal`) is 0.3.1 from
+> July 2026 and predates the Linux token-saving downscale, so install from
+> GitHub above until a new version is published.
 
 `clipimg` prints the saved path to stdout (pipe-friendly) and a colorful `[img #n]` line to stderr. Useful flags: `-d ./shots` (custom dir), `-q` (path only).
 
