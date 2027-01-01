@@ -153,7 +153,7 @@ function showStatus(opts: { dir: string }): void {
     const up = daemon.startedAtMs ? humanDuration(now - daemon.startedAtMs) : '?';
     console.log(`  ${fmt.green('●')} watcher running ${fmt.dim('·')} PID ${fmt.bold(String(daemon.pid))} ${fmt.dim('·')} up ${up}`);
   } else {
-    console.log(`  ${fmt.dim('○ watcher not running — start it by running `clipimg`')}`);
+    console.log(`  ${fmt.dim('○ watcher not running. Start it with `clipimg watch`')}`);
   }
   const noun = plural(store.count);
   const counter = store.counter !== null ? ` ${fmt.dim('·')} ${fmt.dim(`#${store.counter} pastes`)}` : '';
